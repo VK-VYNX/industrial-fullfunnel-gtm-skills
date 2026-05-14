@@ -48,14 +48,14 @@ Do not treat the examples as case studies. Treat them as reusable patterns for p
 
 ## Start Here
 
-1. Read `docs/methodology-overview.md`.
-2. Use `docs/skill-selection-guide.md` to choose the right skill.
-3. Open the relevant `SKILL.md`.
-4. Use examples only as patterns, not as factual company profiles.
+1. Review `docs/repository-architecture.md` for the full skill-pack flowchart.
+2. Read `docs/methodology-overview.md`.
+3. Use `docs/skill-selection-guide.md` to choose the right skill.
+4. Open the relevant `SKILL.md`.
+5. Use examples only as patterns, not as factual company profiles.
 
 ## Methodology Lineage
 
 This repository is inspired by FullFunnel.io style full-funnel B2B demand generation and ABM methodology, adapted for Industrial Engineering and Manufacturing markets.
 
 This repository is independent and is not an official FullFunnel.io publication.
-
